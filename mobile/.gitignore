@@ -1,0 +1,36 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Segredos de assinatura — NUNCA versionar
+android/key.properties
+**/*.jks
+**/*.keystore
+ios/Runner/GoogleService-Info.plist
+android/app/google-services.json
+
+# Android local/build
+android/.gradle/
+android/local.properties
+android/captures/
+android/.kotlin/
+
+# iOS / CocoaPods
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Misc
+*.log
+.DS_Store

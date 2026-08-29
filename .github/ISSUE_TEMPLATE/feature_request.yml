@@ -1,0 +1,33 @@
+name: Feature Request
+description: Propose a new feature or improvement for the community export
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema / Problem
+      description: Qual problema atual essa proposta resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta / Proposal
+      description: Descreva a solucao desejada.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Escopo e impacto / Scope and impact
+      placeholder: API, UI, banco, compatibilidade, riscos
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas / Alternatives
+    validations:
+      required: false

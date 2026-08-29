@@ -1,0 +1,100 @@
+{
+    "name": "NPShop Network",
+    "short_name": "NPShop",
+    "id": "/?source=pwa",
+    "start_url": "/?source=pwa",
+    "scope": "/",
+    "display": "standalone",
+    "display_override": [
+        "window-controls-overlay",
+        "standalone",
+        "minimal-ui",
+        "browser"
+    ],
+    "background_color": "#0e1622",
+    "theme_color": "#0e1622",
+    "orientation": "portrait",
+    "lang": "pt-BR",
+    "dir": "ltr",
+    "description": "Sincronização segura de saves, biblioteca e gerenciamento de conta NPShop.",
+    "categories": [
+        "utilities",
+        "productivity",
+        "entertainment"
+    ],
+    "prefer_related_applications": false,
+    "shortcuts": [
+        {
+            "name": "Dashboard",
+            "short_name": "Início",
+            "url": "/dashboard",
+            "icons": [
+                {
+                    "src": "/assets/logo.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Jogos",
+            "short_name": "Jogos",
+            "url": "/game",
+            "icons": [
+                {
+                    "src": "/assets/logo.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Saves",
+            "short_name": "Saves",
+            "url": "/save",
+            "icons": [
+                {
+                    "src": "/assets/logo.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Suporte",
+            "short_name": "Suporte",
+            "url": "/support/tickets",
+            "icons": [
+                {
+                    "src": "/assets/logo.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        }
+    ],
+    "icons": [
+        {
+            "src": "/assets/logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/assets/logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

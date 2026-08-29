@@ -1,0 +1,79 @@
+public/beta/
+public/stable/
+scratch/*.log
+scratch/*.pid
+scratch/*.json
+scratch/firmware221/*.zip
+scratch/firmware*/
+scratch/*.zip
+support.md
+/.idea/
+/vendor/
+/storage/
+/storage/saves/
+/node_modules
+.phpunit.result.cache
+*.nro
+public/updates/desbloq_patch.zip
+/_converted_titles
+/scripts
+# Nintendo packages
+*.xci
+*.xcz
+*.nsz
+*.nsp
+*.nca
+*.cnmt.xml
+public/010036B0034E4000/
+public/NPShopSwitch-sysmodule-libstratosphere-SDROOT.zip
+public/NPShopSwitch-sysmodule-libstratosphere-main
+public/NPShopSwitch-sysmodule-libstratosphere-main.npdm
+public/NPShopSwitch-sysmodule-modern.zi
+
+# dados grandes + segredos (NÃO commitar)
+phcache/
+live.raw
+.env
+.env.*
+public/tickets/
+public/[0-9A-Fa-f]*/
+
+scratch/
+
+# npshop-online subprojeto (online/) — NUNCA commitar segredos/deps
+/online/node_modules
+/online/**/node_modules
+/online/keys/
+/online/certs/
+/online/ca/
+/online/**/*.key
+/online/**/*.pem
+/online/**/*.der
+/online/**/*.log
+/online/.env
+/online/phcache/
+
+# junk
+__pycache__/
+*.bak
+*.bak-*
+online/server/accounts.json
+
+# release packs (NRO vai pro B2/GitHub, não no git)
+public/pack/
+
+# capturas de RE — contem nsa_id/device_id/digests do cliente, NUNCA commitar
+captures/
+online/captures/
+
+# Binário do pipeline (não versionar — 88MB, distribuído fora do repo)
+public/tools/NPShopPipeline.exe
+public/tools/NPShopPipeline.exe.prev
+
+# Estado de runtime do Nextendo: auth_recall.json guarda IP->PID de jogadores
+# reais (dado pessoal) e os arquivos de NAT trazem endereços de console.
+online/nextendo/data/*
+!online/nextendo/data/.gitkeep
+online/_ref/
+online/nextendo/data-*/
+online/nextendo/data/

@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a reproducible bug in the community export
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumo / Summary
+      description: Descreva o problema em PT-BR ou EN.
+      placeholder: O que quebrou e em qual fluxo?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado / Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento atual / Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs e contexto / Logs and context
+      description: Remova segredos antes de enviar.
+      placeholder: stack trace, request, ambiente, screenshots
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Backend Laravel
+        - API
+        - Admin
+        - Mobile Flutter
+        - Build/CI
+        - Docs
+    validations:
+      required: true

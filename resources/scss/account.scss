@@ -1,0 +1,316 @@
+:root {
+    --nintendo-red: #e60012;
+    --card-bg: #ffffff;
+    --bg-soft: #f5f5f7;
+    --bg-shell: #f7f7fb;
+    --text-main: #20242b;
+    --text-soft: #6f7682;
+    --shadow-soft: 0 2px 6px rgba(15, 23, 42, 0.06), 0 18px 36px rgba(15, 23, 42, 0.08);
+}
+
+body {
+    background: linear-gradient(180deg, #ffffff 0%, var(--bg-shell) 100%);
+}
+
+.account-shell {
+    min-height: calc(100vh - 72px);
+    background:
+        radial-gradient(circle at top, rgba(230, 0, 18, 0.05), transparent 24rem),
+        linear-gradient(180deg, #ffffff 0%, var(--bg-shell) 100%);
+}
+
+.account-wrapper {
+    max-width: 720px;
+    margin: auto;
+}
+
+.account-header {
+    padding: 2rem 1.5rem 1.75rem;
+    border-radius: 2rem;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: var(--shadow-soft);
+}
+
+.account-avatar-ring {
+    width: 132px;
+    height: 132px;
+    margin: 0 auto 1rem;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f3f8 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+.account-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.account-kicker {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.85rem;
+    margin-bottom: 0.85rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--nintendo-red);
+    background: rgba(230, 0, 18, 0.08);
+}
+
+.account-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0;
+}
+
+.account-email {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    margin-top: 0.4rem;
+}
+
+.account-settings {
+    margin-top: 1rem;
+    border-radius: 999px;
+    padding: 0.75rem 1.15rem;
+    font-weight: 600;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+}
+
+.account-section {
+    margin-bottom: 1.5rem;
+}
+
+.section-heading {
+    margin-bottom: 0.9rem;
+    padding-inline: 0.35rem;
+}
+
+.section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.ui-card {
+    background: var(--card-bg);
+    border-radius: 1.5rem;
+    padding: 1rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.family-members {
+    display: grid;
+    gap: 1rem;
+}
+
+.family-highlight {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.family-avatar {
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(180deg, #ff5547 0%, var(--nintendo-red) 100%);
+}
+
+.family-highlight strong,
+.empty-copy strong {
+    display: block;
+    color: var(--text-main);
+}
+
+.family-highlight span,
+.empty-copy span {
+    display: block;
+    color: var(--text-soft);
+    font-size: 0.92rem;
+    margin-top: 0.15rem;
+}
+
+.family-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.family-metric {
+    padding: 0.9rem 0.75rem;
+    text-align: center;
+    border-radius: 1.1rem;
+    background: var(--bg-soft);
+}
+
+.family-metric strong {
+    display: block;
+    font-size: 1.15rem;
+    color: var(--text-main);
+}
+
+.family-metric span {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    margin-top: 0.2rem;
+}
+
+.console-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.console-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+    padding: 1.1rem;
+}
+
+.console-card-top {
+    min-height: 122px;
+    display: grid;
+    place-items: center;
+}
+
+.console-image {
+    width: 118px;
+    max-width: 100%;
+    margin: 0 auto;
+    filter: drop-shadow(0 16px 22px rgba(15, 23, 42, 0.14));
+}
+
+.console-card-copy {
+    display: grid;
+    gap: 0.2rem;
+}
+
+.console-name {
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.console-model {
+    font-size: 0.88rem;
+    color: var(--text-soft);
+}
+
+.console-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding-top: 0.35rem;
+}
+
+.console-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.05);
+    color: var(--text-main);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.console-link {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--nintendo-red);
+    text-decoration: none;
+}
+
+.console-link:hover {
+    color: #b3000d;
+}
+
+.game-scroll {
+    display: flex;
+    gap: 0.9rem;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    scrollbar-width: none;
+}
+
+.game-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.game-card {
+    flex: 0 0 118px;
+    color: inherit;
+}
+
+.game-card img {
+    width: 118px;
+    aspect-ratio: 0.72;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
+    background: #dfe5ee;
+}
+
+.game-card span {
+    display: block;
+    margin-top: 0.55rem;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    color: var(--text-main);
+}
+
+.empty-card {
+    padding: 1.15rem;
+}
+
+.navbar {
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+@media (max-width: 575.98px) {
+    .account-wrapper {
+        padding-inline: 0.6rem;
+    }
+
+    .account-header {
+        padding: 1.5rem 1rem;
+    }
+
+    .console-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.85rem;
+    }
+
+    .console-card {
+        padding: 1rem 0.85rem;
+    }
+
+    .console-image {
+        width: 102px;
+    }
+
+    .family-metrics {
+        grid-template-columns: 1fr;
+    }
+}

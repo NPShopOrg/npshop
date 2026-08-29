@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#121820">
+    <title>NPShop Offline</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #121820;
+            --surface: #1a2433;
+            --line: #2a3a52;
+            --text: #ecf3ff;
+            --muted: #9fb3cf;
+            --accent: #e60012;
+        }
+
+        * { box-sizing: border-box; }
+        html, body { height: 100%; }
+        body {
+            margin: 0;
+            font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(1200px 600px at 50% -20%, #243349 0%, var(--bg) 56%);
+            color: var(--text);
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: min(560px, 100%);
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 22px 42px rgba(0, 0, 0, .35);
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 1.4rem;
+            letter-spacing: -.02em;
+        }
+
+        p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.55;
+        }
+
+        .row {
+            margin-top: 18px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            border: 0;
+            border-radius: 999px;
+            padding: 10px 16px;
+            font-weight: 700;
+            font-size: .92rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            border: 1px solid var(--line);
+            color: var(--text);
+        }
+    </style>
+</head>
+<body>
+<article class="card">
+    <h1>Sem conexão no momento</h1>
+    <p>O NPShop continua aberto como app. Assim que a conexão voltar, atualize para sincronizar seus dados.</p>
+    <div class="row">
+        <button class="btn btn-primary" onclick="location.reload()">Tentar novamente</button>
+        <a class="btn btn-ghost" href="/dashboard">Ir para o painel</a>
+    </div>
+</article>
+</body>
+</html>

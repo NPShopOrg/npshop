@@ -1,0 +1,9 @@
+.git
+**/build
+**/out
+**/.cache
+**/*.o
+**/*.elf
+**/*.nso
+**/*.nsp
+**/*.npdm

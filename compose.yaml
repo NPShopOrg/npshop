@@ -1,0 +1,11 @@
+services:
+  npshop-relay:
+    build:
+      context: .
+      dockerfile: backend-relay/Dockerfile
+    image: npshoponline/relay:local
+    container_name: npshop-relay
+    restart: unless-stopped
+    command: ["--host", "0.0.0.0", "--port", "28080"]
+    ports:
+      - "28080:28080/udp"
